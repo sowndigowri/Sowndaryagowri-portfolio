@@ -1,0 +1,153 @@
+{
+ "sections": [
+  {
+   "id": "about",
+   "title": "About",
+   "items": [
+    {
+     "title": "Professional profile: Sowndaryagowri N",
+     "text": "I am a B.Tech Artificial Intelligence and Data Science graduate with an interest in Artificial Intelligence, Machine Learning and Data Analytics. I enjoy working with data, developing intelligent applications and transforming complex information into meaningful insights. Through academic projects, practical development and internship experience, I have gained exposure to machine learning, Python development, data visualization and AI-powered solutions. I am continuously improving my technical skills and looking forward to contributing to real-world technology projects."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": "Technical expertise",
+   "items": [
+    {
+     "title": "Programming and development",
+     "text": "Python, SQL, Flask, Streamlit, REST APIs, Git, GitHub, Jupyter, VS Code, Google Colab."
+    },
+    {
+     "title": "Machine learning",
+     "text": "Scikit-learn, classification, regression, clustering, model evaluation."
+    },
+    {
+     "title": "Data analysis and visualization",
+     "text": "Pandas, NumPy, data cleaning, exploratory data analysis, KPI analysis, Power BI, Power Query, DAX basics, Excel, Matplotlib, Seaborn."
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "title": "Featured projects",
+   "items": [
+    {
+     "key": "email",
+     "title": "Agentic Email Assistant",
+     "kind": "Individual project",
+     "text": "An assistant that monitors Gmail, filters important senders, uses Gemini to summarize, classify urgency and draft replies, and sends WhatsApp notifications through Twilio. A reply is sent only after the user approves it.",
+     "problem": "Important emails are easy to miss without constantly checking the inbox.",
+     "tech": "Python, Flask, LangGraph, LangChain, Gemini API, Gmail API, Twilio WhatsApp, MySQL, APScheduler",
+     "mine": "Built individually, including the workflow, integrations, approval commands and Flask dashboard.",
+     "repo": "https://github.com/sowndigowri/agentic-email-assistant",
+     "video": "https://www.youtube.com/embed/UGjKT7S9B70"
+    },
+    {
+     "key": "aware",
+     "title": "AWARE-AI",
+     "kind": "Team project",
+     "text": "AWARE-AI: An Intelligent Machine Learning Framework for Digital Wellbeing Risk Analysis and Personalized Intervention. It analyzes digital behaviour and gives recommendations, with location-based triggers and keyword and content filtering. The resume reports 85% recommendation accuracy.",
+     "problem": "Spotting digital wellbeing risk from usage behaviour and turning it into useful intervention.",
+     "tech": "Python, machine learning",
+     "mine": "Machine learning model training and behavioural analysis.",
+     "repo": "https://github.com/sowndigowri/AWARE-AI-based-digital-Wellbeing-Analysis-and-Recommendation-Engine",
+     "video": "https://www.youtube.com/embed/zK1QOtvcAaw"
+    },
+    {
+     "key": "cloud",
+     "title": "Intelligent Cloud Seeding Decision System",
+     "kind": "Machine learning project",
+     "text": "A Streamlit app that predicts rain or no rain, rainfall amount and intensity from weather data using Random Forest models. The notebook also trains a MobileNetV2 cloud image classifier (about 58% validation accuracy on 192 images). In the current app an uploaded cloud image is displayed but not used in the prediction. Final date-based test accuracy for rain occurrence in the notebook is 90%.",
+     "problem": "Assessing rainfall conditions to support cloud seeding decisions.",
+     "tech": "Python, TensorFlow/Keras, Scikit-learn, Pandas, NumPy, Streamlit",
+     "mine": "",
+     "repo": "https://github.com/sowndigowri/-Intelligent-Cloud-Seeding-Decision-System",
+     "video": "https://www.youtube.com/embed/h-fezdDIOAA"
+    },
+    {
+     "key": "workforcex",
+     "title": "WorkForceX",
+     "kind": "Team project",
+     "text": "An AI-powered workforce liquidity platform that connects project demand with deployment-ready talent. It includes workforce readiness scoring, AI workforce matching, project creation and candidate invitations, with MongoDB for data storage.",
+     "problem": "Organizations struggle to find skilled people quickly while capable people remain unemployed or underemployed.",
+     "tech": "Python, MongoDB (PyMongo), web frontend",
+     "mine": "",
+     "repo": "https://github.com/sowndigowri/workforce-project",
+     "video": "https://www.youtube.com/embed/y5LvDNwHxkU"
+    }
+   ]
+  },
+  {
+   "id": "powerbi",
+   "title": "Power BI analytics",
+   "items": [
+    {
+     "key": "powerbi",
+     "title": "Digital Wellbeing Analysis Dashboard",
+     "kind": "Data analytics project",
+     "text": "An interactive Power BI dashboard that studies digital usage behaviour, distraction patterns and wellbeing indicators using synthetic data. Data was prepared with Power Query and measures were built in DAX. Four report pages cover an introduction, an executive overview, distraction intelligence, and wellbeing and user insights. Users can compare distraction scores by time of day, content category, application and burnout risk, and review screen time and sleep indicators across user groups.",
+     "problem": "Screen-time totals alone do not show where, when and for whom digital use becomes distracting.",
+     "tech": "Power BI, Power Query, DAX, synthetic data",
+     "mine": "",
+     "repo": "https://github.com/sowndigowri/Digitall-Wellbeing-Analysis-Dashboard"
+    }
+   ]
+  },
+  {
+   "id": "internship",
+   "title": "Internship experience",
+   "items": [
+    {
+     "title": "Machine Learning Intern, Iyarkai Tech Lab",
+     "text": "Three months (resume date: Nov 2024). Built a voice-assisted chatbot with Flask and the Llama API, integrated speech synthesis, handled API integration and debugging, and reduced response time by 30% through API optimization."
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Research and publications",
+   "items": [
+    {
+     "title": "AWARE-AI: An Intelligent Machine Learning Framework for Digital Wellbeing Risk Analysis and Personalized Intervention",
+     "text": "Accepted by IJSR on 1 April 2026. The paper addresses the identification of digital wellbeing risk with machine learning and the personalization of intervention. My contribution to the AWARE-AI project was machine learning model training and behavioural analysis.",
+     "paper": "https://drive.google.com/file/d/147QEwN9RYm4Kvn5GwCcrRo8LrI-3yjOF/view?usp=drivesdk"
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": "Education",
+   "items": [
+    {
+     "title": "B.Tech Artificial Intelligence and Data Science",
+     "text": "Jansons Institute of Technology, 2022 to 2026, CGPA 8.3/10."
+    },
+    {
+     "title": "Higher secondary",
+     "text": "P.A.C.R. Ammani Ammal Girls Higher Secondary School, 2022, 78.3%."
+    }
+   ]
+  },
+  {
+   "id": "certs",
+   "title": "Certifications",
+   "items": [
+    {
+     "title": "Certifications",
+     "text": "Machine Learning Certification, Faith Group of Companies (2023). Python and Data Structures Bootcamp, Jansons Institute of Technology (2024). Prompt Engineering with AI, Infomatronics Project Services (2025)."
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": "Contact",
+   "items": [
+    {
+     "title": "Contact details",
+     "text": "Email sowndigowri@gmail.com, GitHub github.com/sowndigowri, or LinkedIn."
+    }
+   ]
+  }
+ ]
+}
